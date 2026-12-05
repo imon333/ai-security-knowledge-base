@@ -11,7 +11,7 @@ Each module has its own interactive HTML dashboard containing documented chapter
 | # | Module | Dashboard |
 |---|---|---|
 | 01 | AI Fundamentals | [View Dashboard](./01-AI-Fundamentals.html) |
-| 02 | Secure AI Systems | [View Dashboard](./02-Secure-AI-Systems.html) |
+| 02 | Secure AI Systems | [View Dashboard](./securing_ai_systems_dashboard.html) | |
 | 03 | Prompt Security | [View Dashboard](./03-Prompt-Security.html) |
 | 04 | AI Supply Chain Security | [View Dashboard](./04-AI-Supply-Chain-Security.html) |
 | 05 | Data Poisoning | [View Dashboard](./05-Data-Poisoning.html) |
