@@ -11,7 +11,7 @@ Each module has its own interactive HTML dashboard containing documented chapter
 | # | Module | Dashboard |
 |---|---|---|
 | 01 | AI Fundamentals | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/01-AI-Fundamentals.html) |
-| 02 | Secure AI Systems | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/securing_ai_systems_dashboard.html) |
+| 02 | Secure AI Systems | [View Dashboard](https://imon333.github.io/ai-security-knowledge-base/securing_ai_systems_dashboard.html) |
 | 03 | Prompt Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/03-Prompt-Security.html) |
 | 04 | AI Supply Chain Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/04-AI-Supply-Chain-Security.html) |
 | 05 | Data Poisoning | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/05-Data-Poisoning.html) |
