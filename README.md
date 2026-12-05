@@ -12,7 +12,7 @@ Each module has its own interactive HTML dashboard containing documented chapter
 |---|---|---|
 | 01 | AI Fundamentals | [not available yet] |
 | 02 | Secure AI Systems | [View Dashboard](https://imon333.github.io/ai-security-knowledge-base/securing_ai_systems_dashboard.html) |
-| 03 | Prompt Security | [View Dashboard](https://imon333.github.io/ai-security-knowledge-base/LLM-security-interactive-dashboard.html) |
+| 03 | Prompt Security | [View Dashboard](https://imon333.github.io/ai-security-knowledge-base/llm_security_interactive_dashboard.html) |
 | 04 | AI Supply Chain Security | [not available yet]|
 | 05 | Data Poisoning | [not available yet]|
 
