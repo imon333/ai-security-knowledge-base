@@ -6,7 +6,7 @@ This repository documents my learning journey in Artificial Intelligence Securit
 
 Each module has its own interactive HTML dashboard containing documented chapters, key concepts, explanations, practical examples, and learning notes.
 
-## 📚 Learning Modules
+## Learning Modules
 
 | # | Module | Dashboard |
 |---|---|---|
@@ -16,7 +16,7 @@ Each module has its own interactive HTML dashboard containing documented chapter
 | 04 | AI Supply Chain Security | [View Dashboard](./04-AI-Supply-Chain-Security.html) |
 | 05 | Data Poisoning | [View Dashboard](./05-Data-Poisoning.html) |
 
-## 🎯 Purpose
+## Purpose
 
 - Document and organize my AI Security learning journey.
 - Understand important AI security concepts and vulnerabilities.
@@ -24,11 +24,11 @@ Each module has its own interactive HTML dashboard containing documented chapter
 - Keep notes and practical examples for future revision.
 - Share knowledge and learning resources with others.
 
-## 🛠️ Learning Resources
+## Learning Resources
 
 - [TryHackMe](https://tryhackme.com/)
 
-## 📌 Disclaimer
+## Disclaimer
 
 This repository is created for educational purposes and knowledge sharing. The content represents my personal learning notes and understanding of AI Security.
 
