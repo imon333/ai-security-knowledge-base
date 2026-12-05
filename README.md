@@ -8,18 +8,18 @@ Each module has its own interactive HTML dashboard containing documented chapter
 
 ## Learning Modules
 
-| # | Module | Interactive Dashboard | Source File |
-|---|---|---|---|
-| 01 | AI Fundamentals | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/01-AI-Fundamentals.html) | [Download / Code](./01-AI-Fundamentals.html) |
-| 02 | Secure AI Systems | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/securing_ai_systems_dashboard.html) | [Download / Code](./securing_ai_systems_dashboard.html) |
-| 03 | Prompt Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/03-Prompt-Security.html) | [Download / Code](./03-Prompt-Security.html) |
-| 04 | AI Supply Chain Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/04-AI-Supply-Chain-Security.html) | [Download / Code](./04-AI-Supply-Chain-Security.html) |
-| 05 | Data Poisoning | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/05-Data-Poisoning.html) | [Download / Code](./05-Data-Poisoning.html) |
+| # | Module | Dashboard |
+|---|---|---|
+| 01 | AI Fundamentals | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/01-AI-Fundamentals.html) |
+| 02 | Secure AI Systems | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/securing_ai_systems_dashboard.html) |
+| 03 | Prompt Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/03-Prompt-Security.html) |
+| 04 | AI Supply Chain Security | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/04-AI-Supply-Chain-Security.html) |
+| 05 | Data Poisoning | [View Dashboard](https://<YOUR-USERNAME>.github.io/<YOUR-REPO-NAME>/05-Data-Poisoning.html) |
 
 ## How to Use the Dashboards
 
-- **View Online:** Click any **View Dashboard** link in the table above to open the interactive dashboard directly in your browser.
-- **Run Locally:** You can also download any `.html` file from this repository (click the **Download / Code** link, then click the download icon in the top-right corner, or clone the repository). Once downloaded, simply double-click the `.html` file—it will automatically open in your default web browser and run locally with no extra setup required.
+- **View Online:** Click any **View Dashboard** link above to open the interactive dashboard directly in your browser.
+- **Run Locally:** You can also download any `.html` file from this repository and double-click it—it will open automatically in your browser and run locally.
 
 ## Purpose
 
